@@ -1,0 +1,86 @@
+FinanceTracker/
+├── build.gradle (Project)
+├── settings.gradle
+├── gradle.properties
+├── gradle/
+│   └── wrapper/
+│       ├── gradle-wrapper.jar
+│       └── gradle-wrapper.properties
+├── app/
+│   ├── build.gradle (Module)
+│   └── src/
+│       └── main/
+│           ├── AndroidManifest.xml
+│           ├── java/com/example/financetracker/
+│           │   ├── data/
+│           │   │   ├── AppDatabase.kt
+│           │   │   ├── dao/
+│           │   │   │   ├── ExpenseDao.kt
+│           │   │   │   ├── IncomeDao.kt
+│           │   │   │   ├── SavingsGoalDao.kt
+│           │   │   │   ├── BillDao.kt
+│           │   │   │   └── BillSplitDao.kt
+│           │   │   └── entity/
+│           │   │       ├── Expense.kt
+│           │   │       ├── Income.kt
+│           │   │       ├── SavingsGoal.kt
+│           │   │       ├── Bill.kt
+│           │   │       ├── BillSplit.kt
+│           │   │       └── BillSplitPerson.kt
+│           │   ├── ui/
+│           │   │   ├── MainActivity.kt
+│           │   │   ├── AddExpenseActivity.kt
+│           │   │   ├── AddIncomeActivity.kt
+│           │   │   ├── SavingsActivity.kt
+│           │   │   ├── BillSplitActivity.kt
+│           │   │   ├── BillsActivity.kt
+│           │   │   ├── fragments/
+│           │   │   │   ├── HomeFragment.kt
+│           │   │   │   ├── TransactionsFragment.kt
+│           │   │   │   ├── SavingsFragment.kt
+│           │   │   │   └── ToolsFragment.kt
+│           │   │   └── adapters/
+│           │   │       ├── ExpenseAdapter.kt
+│           │   │       ├── IncomeAdapter.kt
+│           │   │       ├── SavingsGoalAdapter.kt
+│           │   │       ├── BillAdapter.kt
+│           │   │       └── BillSplitAdapter.kt
+│           │   ├── viewmodel/
+│           │   │   ├── ExpenseViewModel.kt
+│           │   │   ├── IncomeViewModel.kt
+│           │   │   ├── SavingsGoalViewModel.kt
+│           │   │   ├── BillViewModel.kt
+│           │   │   └── BillSplitViewModel.kt
+│           │   ├── widget/
+│           │   │   ├── FinanceWidgetProvider.kt
+│           │   │   └── WidgetUpdateReceiver.kt
+│           │   └── WidgetUpdateHelper.kt
+│           └── res/
+│               ├── layout/
+│               │   ├── activity_main.xml
+│               │   ├── fragment_home.xml
+│               │   ├── fragment_transactions.xml
+│               │   ├── fragment_savings.xml
+│               │   ├── fragment_tools.xml
+│               │   ├── activity_add_expense.xml
+│               │   ├── activity_add_income.xml
+│               │   ├── activity_savings.xml
+│               │   ├── activity_bill_split.xml
+│               │   ├── activity_bills.xml
+│               │   ├── item_expense.xml
+│               │   ├── item_income.xml
+│               │   ├── item_savings_goal.xml
+│               │   ├── item_bill.xml
+│               │   ├── item_bill_split.xml
+│               │   └── widget_layout.xml
+│               ├── drawable/           (icons you can add later)
+│               ├── menu/
+│               │   └── bottom_nav_menu.xml
+│               ├── values/
+│               │   ├── strings.xml
+│               │   ├── colors.xml
+│               │   └── themes.xml
+│               ├── xml/
+│               │   ├── shortcuts.xml
+│               │   └── widget_info.xml
+│               └── mipmap-*           (launcher icons – create with Image Asset Studio)gff
